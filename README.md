@@ -1,7 +1,7 @@
 # Laberinto
 Reto 2 de Penguin Academy 
 #  Laberinto Animado
-![Texto alternativo](./2/Laberinto_tiempos.png)
+![Texto alternativo](./Laberinto_tiempos.png)
 
 ##  Cómo generé el laberinto
 El laberinto se representa como una matriz cuadrada donde:
